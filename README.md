@@ -9,7 +9,7 @@ Ingeniero de Minas (UNSCH) y Magíster en Ingeniería de Software (UNMSM). Llevo
 
 Trabajo bajo acuerdos de confidencialidad, así que los proyectos los presento por su **método y sus resultados, no por el nombre del cliente**. Están publicados como model cards —con sus métricas, su ETL, su arquitectura y sus hallazgos— en **[miqueas.dev](https://miqueas.dev)**.
 
-Docente de analítica y machine learning aplicados a minería en GEOMINA, Escuela Global y CODE@UNI. Profesor asistente en la UNMSM y Mentor del Programa de Mentoring del IIMP.
+CEO y fundador de **Shift Gamma**. Docente de analítica y machine learning aplicados a minería en GEOMINA, Escuela Global y CODE@UNI, y Mentor del Programa de Mentoring del IIMP.
 
 ## 📫 CÓMO ENCONTRARME
 
