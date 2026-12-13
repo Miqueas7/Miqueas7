@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img"
+     aria-label="Miqueas Quintanilla Ventura. Ingeniero de Minas, CEO y fundador de Shift Gamma.">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f5f0"/><stop offset="1" stop-color="#ece8df"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" rx="18" fill="url(#g)"/>
+  <path d="M -20 150 C 220 110, 420 180, 640 140 S 1040 100, 1300 130" fill="none" stroke="#ddd6c8" stroke-width="1.4"/>
+  <path d="M -20 180 C 220 136, 420 210, 640 170 S 1040 133, 1300 160" fill="none" stroke="#ddd6c8" stroke-width="1.4"/>
+  <path d="M -20 210 C 220 162, 420 240, 640 200 S 1040 166, 1300 190" fill="none" stroke="#ddd6c8" stroke-width="1.4"/>
+  <path d="M -20 240 C 220 188, 420 270, 640 230 S 1040 199, 1300 220" fill="none" stroke="#ddd6c8" stroke-width="1.4"/>
+  <path d="M -20 270 C 220 214, 420 300, 640 260 S 1040 232, 1300 250" fill="none" stroke="#ddd6c8" stroke-width="1.4"/>
+  <path d="M -20 300 C 220 240, 420 330, 640 290 S 1040 265, 1300 280" fill="none" stroke="#ddd6c8" stroke-width="1.4"/>
+  <path d="M -20 330 C 220 266, 420 360, 640 320 S 1040 298, 1300 310" fill="none" stroke="#ddd6c8" stroke-width="1.4"/>
+  <rect x="64" y="72" width="56" height="5" rx="2.5" fill="#b4661c"/>
+  <text x="64" y="132" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#1a2230">Miqueas Quintanilla Ventura</text>
+  <text x="64" y="172" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#3c4a5e">Ingeniero de Minas · CEO y fundador de Shift Gamma</text>
+  <text x="64" y="220" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0e8a87" letter-spacing="2">VENTILACIÓN · GEOMECÁNICA · VOLADURA</text>
+  <text x="64" y="244" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0e8a87" letter-spacing="2">MACHINE LEARNING · GEMELOS DIGITALES</text>
+  <text x="64" y="280" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#6b778a">Autor de VentPy, RockMassPy y BlastingPy</text>
+  <line x1="935" y1="64" x2="935" y2="250" stroke="#0e8a87" stroke-width="4" stroke-linecap="round"/>
+  <line x1="1195" y1="250" x2="1195" y2="86" stroke="#b4661c" stroke-width="4" stroke-linecap="round"/>
+  <line x1="935" y1="120" x2="1195" y2="120" stroke="#8a94a4" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="935" y1="185" x2="1195" y2="185" stroke="#8a94a4" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="935" y1="250" x2="1195" y2="250" stroke="#8a94a4" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="1030" y1="120" x2="1030" y2="185" stroke="#8a94a4" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="1115" y1="185" x2="1115" y2="250" stroke="#8a94a4" stroke-width="2.6" stroke-linecap="round"/>
+  <polygon points="930.0,86.0 940.0,86.0 935.0,97.0" fill="#0e8a87"/>
+  <polygon points="976.5,115.0 976.5,125.0 987.5,120.0" fill="#8a94a4"/>
+  <polygon points="976.5,180.0 976.5,190.0 987.5,185.0" fill="#8a94a4"/>
+  <polygon points="1019.0,245.0 1019.0,255.0 1030.0,250.0" fill="#8a94a4"/>
+  <polygon points="1190.0,191.0 1200.0,191.0 1195.0,180.0" fill="#b4661c"/>
+  <circle cx="935" cy="120" r="5.5" fill="#f7f5f0" stroke="#8a94a4" stroke-width="2.2"/>
+  <circle cx="935" cy="185" r="5.5" fill="#f7f5f0" stroke="#8a94a4" stroke-width="2.2"/>
+  <circle cx="935" cy="250" r="5.5" fill="#f7f5f0" stroke="#8a94a4" stroke-width="2.2"/>
+  <circle cx="1195" cy="120" r="5.5" fill="#f7f5f0" stroke="#8a94a4" stroke-width="2.2"/>
+  <circle cx="1195" cy="185" r="5.5" fill="#f7f5f0" stroke="#8a94a4" stroke-width="2.2"/>
+  <circle cx="1195" cy="250" r="5.5" fill="#f7f5f0" stroke="#8a94a4" stroke-width="2.2"/>
+  <circle cx="1030" cy="120" r="5.5" fill="#f7f5f0" stroke="#8a94a4" stroke-width="2.2"/>
+  <circle cx="1030" cy="185" r="5.5" fill="#f7f5f0" stroke="#8a94a4" stroke-width="2.2"/>
+  <circle cx="1115" cy="185" r="5.5" fill="#f7f5f0" stroke="#8a94a4" stroke-width="2.2"/>
+  <circle cx="1115" cy="250" r="5.5" fill="#f7f5f0" stroke="#8a94a4" stroke-width="2.2"/>
+  <line x1="909" y1="64" x2="961" y2="64" stroke="#6b778a" stroke-width="2"/>
+  <circle cx="1195" cy="64" r="20" fill="#f7f5f0" stroke="#b4661c" stroke-width="3"/>
+  <path d="M 1195 64 q 4 -15 0 -16 q -6 6 0 16 z" fill="#b4661c" transform="rotate(0 1195 64)"/>
+  <path d="M 1195 64 q 4 -15 0 -16 q -6 6 0 16 z" fill="#b4661c" transform="rotate(120 1195 64)"/>
+  <path d="M 1195 64 q 4 -15 0 -16 q -6 6 0 16 z" fill="#b4661c" transform="rotate(240 1195 64)"/>
+  <circle cx="1195" cy="64" r="3" fill="#b4661c"/>
+  <text x="921" y="52" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#6b778a" text-anchor="middle" letter-spacing="1">INGRESO</text>
+  <text x="1195" y="34" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#6b778a" text-anchor="middle" letter-spacing="1">EXTRACCIÓN</text>
+  <text x="1065.0" y="280" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#6b778a" text-anchor="middle" letter-spacing="1">Q = 185 m³/s · ΔP = 2.4 kPa</text>
+</svg>

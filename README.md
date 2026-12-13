@@ -1,7 +1,10 @@
 
-![Banner de Miqueas](github-header.png)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="portada-light.svg">
+  <img alt="Miqueas Quintanilla Ventura. Ingeniero de Minas, CEO y fundador de Shift Gamma." src="portada-dark.svg">
+</picture>
 
-Bienvenido a mi rincón en GitHub, donde la magia de la ciencia de datos, backend y el desarrollo de software se encuentran! 🚀
+Bienvenido a mi GitHub: aquí la ingeniería de minas se encuentra con los datos y el software. Herramientas abiertas de ventilación, geomecánica y voladura, y modelos que llegan a producción. 🚀
 
 ##  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3I3Mml5eWh0Zm40NGo4ODdhNjAyMTZncG0zNDBjZXpheWsydjljbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/ahVlmHJzTMxygUxUou/giphy.gif" width="30"/>  SOBRE MÍ
 
@@ -113,8 +116,6 @@ Si le pides un gas que la norma no regula, **falla con un error** en vez de devo
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 ## FRAMEWORKS
-![Django](https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-%23512BD4.svg?style=for-the-badge&logo=.net&logoColor=white)
 ![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-%2343853D.svg?style=for-the-badge&logo=node.js&logoColor=white)
@@ -155,16 +156,37 @@ Si le pides un gas que la norma no regula, **falla con un error** en vez de devo
 ![Miqueas GitHub stats](https://github-readme-stats.vercel.app/api?username=Miqueas7&show_icons=true&theme=dark) ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Miqueas7&layout=compact&theme=dark)
 
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=Miqueas7&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy) <img src="https://komarev.com/ghpvc/?username=Miqueas7&style=flat-square&color=blue" alt=""/>   ![GitHub Followers](https://img.shields.io/github/followers/Miqueas7?style=social)  ![GitHub Followers](https://img.shields.io/github/stars/Miqueas7?style=social)
+<img src="https://komarev.com/ghpvc/?username=Miqueas7&style=flat-square&color=blue" alt=""/>   ![GitHub Followers](https://img.shields.io/github/followers/Miqueas7?style=social)  ![GitHub Followers](https://img.shields.io/github/stars/Miqueas7?style=social)
 
-## 📈 VIDEOS DE YOUTUBE
-<table style="width:10%">
+## 🎥 CHARLAS Y TALLERES
+
+Talleres y charlas que he dictado sobre IA, Python y automatización aplicadas a minería e ingeniería. Todos están en una sola lista: **[▶ Ver la lista en YouTube](https://www.youtube.com/playlist?list=PLAFyOpnATc_w)**
+
+<table>
   <tr>
-    <td>
-      <a href="https://www.youtube.com/watch?v=CKB7C3x_NH4&t=17s&ab_channel=SergioAlejandroCampos-EXCELeINFO">
-        <img src="Workshop.jpg" alt="Video Thumbnail">
-      </a>
+    <td width="33%" valign="top">
+      <a href="https://www.youtube.com/watch?v=GajTBp08_pw"><img src="https://i.ytimg.com/vi/GajTBp08_pw/hqdefault.jpg" alt="Taller: predicción de costos y KPIs mineros con IA y Python"></a><br>
+      <sub><b>Predicción de costos y KPIs mineros con IA y Python</b><br>Taller · Escuela Global</sub>
     </td>
+    <td width="33%" valign="top">
+      <a href="https://www.youtube.com/watch?v=UG4z6-BmqBQ"><img src="https://i.ytimg.com/vi/UG4z6-BmqBQ/hqdefault.jpg" alt="Taller: predicción de costos y KPIs mineros con IA y Python, primera edición"></a><br>
+      <sub><b>Predicción de costos y KPIs mineros con IA y Python (1.ª edición)</b><br>Taller · Escuela Global</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://www.youtube.com/watch?v=-A-BimaNbVE"><img src="https://i.ytimg.com/vi/-A-BimaNbVE/hqdefault.jpg" alt="Predicción del tiempo de ciclo: de Excel a IA con Python"></a><br>
+      <sub><b>Predicción del tiempo de ciclo: de Excel a IA con Python</b><br>Charla · Escuela Global</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://www.youtube.com/watch?v=Y7b_nup042g"><img src="https://i.ytimg.com/vi/Y7b_nup042g/hqdefault.jpg" alt="Espacio de consultas: SQL y Python"></a><br>
+      <sub><b>Espacio de consultas: SQL y Python</b><br>Sesión en vivo · Escuela Global</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://www.youtube.com/watch?v=CKB7C3x_NH4"><img src="https://i.ytimg.com/vi/CKB7C3x_NH4/hqdefault.jpg" alt="Integrando AutoCAD con Excel"></a><br>
+      <sub><b>Integrando AutoCAD con Excel</b><br>Workshop #27 · EXCELeINFO</sub>
+    </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
