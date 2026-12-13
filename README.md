@@ -16,7 +16,19 @@ Docente de analítica y machine learning aplicados a minería en GEOMINA, Escuel
 🌐 **[miqueas.dev](https://miqueas.dev)** — portafolio con las model cards y sus métricas
 
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mqv/)  [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://web.facebook.com/Miqueas.Quintanilla)  [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)]( https://w.app/Miqueas)   [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/miqueasquintanilla/)  [![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://twitter.com/MiCkYMattheus)  [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Miqui7)  [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/1010018201339445389)
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mqv/)  [![ORCID](https://img.shields.io/badge/ORCID-0009--0001--8503--3498-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-8503-3498)  [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://web.facebook.com/Miqueas.Quintanilla)  [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)]( https://w.app/Miqueas)   [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/miqueasquintanilla/)  [![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://twitter.com/MiCkYMattheus)  [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Miqui7)  [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/1010018201339445389)
+
+## 📚 LIBRERÍAS OPEN SOURCE PARA MINERÍA
+
+Tres librerías con núcleo en C++20 y API de Python, publicadas en PyPI y con DOI en Zenodo para que se puedan citar en informes, tesis y papers.
+
+| Librería | Qué resuelve | Instalar | Citar |
+|---|---|---|---|
+| **[VentPy](https://miqueas.dev/ventpy)** | Demanda de aire, redes (Hardy Cross), ventiladores y cobertura, con normas de Perú y Chile | `pip install ventpy` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25163537.svg)](https://doi.org/10.5281/zenodo.25163537) |
+| **[RockMassPy](https://miqueas.dev/rockmasspy)** | Clasificaciones de macizo rocoso (RQD, RMR, Q, GSI, MRMR, SMR), Hoek-Brown, sostenimiento y taludes | `pip install rockmasspy` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25163539.svg)](https://doi.org/10.5281/zenodo.25163539) |
+| **[BlastingPy](https://miqueas.dev/blastingpy)** | Vibraciones, sobrepresión de aire, proyección de rocas y campo cercano (Holmberg-Persson) | `pip install blastingpy` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25163543.svg)](https://doi.org/10.5281/zenodo.25163543) |
+
+Cada resultado indica el método y la fuente que sigue. Si usas alguna, cita su DOI.
 
 ## 🌬️ VENTPY — LIBRERÍA OPEN SOURCE DE VENTILACIÓN DE MINAS
 
@@ -57,11 +69,6 @@ Si le pides un gas que la norma no regula, **falla con un error** en vez de devo
 - **[API DB](https://github.com/Miqueas7/API-DB)** — API para administrar bases de datos en la nube.
 - **[Administrador de Bases de Datos](https://github.com/Miqueas7/Administrador_Bases_datos)** — Administración de bases de datos en local, configurando puerto y credenciales.
 - **[Instalador PY](https://github.com/Miqueas7/Instalador-Py)** — Instalador de complementos de Excel y otros archivos.
-
-**Trabajos para terceros**
-
-- **[Repositorio Freelancer](https://github.com/Miqueas7/Repositorio-Freelancer)** — Proyectos realizados para clientes.
-- **[Landing Frutayapp](https://github.com/Miqueas7/frutayapp-landing-main)** · **[Landing Ayalzzich](https://github.com/Miqueas7/ayalzzich-landing-main)**
 
 ## 🛠️ TECNOLOGÍAS Y HERRAMIENTAS
 
